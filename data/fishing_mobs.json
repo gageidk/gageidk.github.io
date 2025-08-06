@@ -1,0 +1,1253 @@
+[
+            {
+                "Name":"Sea Walker",
+                "LevelRequirement":1,
+                "Weight":800,
+                "Rarity":"Common",
+                "XP":150,
+                "Boosts":{
+                    "Common Hook":true
+                },
+                "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":5000000
+                }},
+            {
+                "Name":"Squid",
+                "LevelRequirement":1,
+                "Weight":1200,
+                "Rarity":"Common",
+                "XP":75,
+                "Boosts":{
+                    "Common Hook":true,
+                    "Squid Hat":true
+                },
+                "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":5000000
+            }},
+            {
+                "Name":"Night Squid",
+                "LevelRequirement":1,
+                "Weight":1200,
+                "Rarity":"Common",
+                "XP":75,
+                "Boosts":{
+                    "Common Hook":true,
+                    "Squid Hat":true
+                },
+                "Requirements":[
+                    {
+                        "Type":"Water",
+                        "Time":"Night",
+                        "Bait":"Dark Bait"
+                    },
+                    {
+                        "Type":"Water",
+                        "Location":"Park",
+                        "Weather":"Raining"
+                    }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":5000000
+            }},
+            {
+                "Name":"Sea Guardian",
+                "LevelRequirement":5,
+                "Weight":600,
+                "Rarity":"Common",
+                "XP":250,
+                "Boosts":{
+                    "Common Hook":true
+                },
+                "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":5000000
+            }},
+            {
+            "Name":"Sea Archer",
+            "LevelRequirement":9,
+            "Weight":550,
+            "Rarity":"Uncommon",
+            "XP":169,
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+            }},
+            
+            {
+            "Name":"Rider Of The Deep",
+            "LevelRequirement":11,
+            "Weight":400,
+            "Rarity":"Uncommon",
+            "XP":338,
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+            }},
+        
+            {
+                "Name":"Catfish",
+                "LevelRequirement":13,
+                "Weight":250,
+                "Rarity":"Rare",
+                "XP":405,
+                "Boosts":{
+                    "Whale Bait":true
+                },
+                "Requirements":[
+                        {
+                            "Type":"Water"
+                        }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":2500000
+            }},
+            {
+                "Name":"Carrot King",
+                "LevelRequirement":14,
+                "Weight":250,
+                "Rarity":"Rare",
+                "XP":300,
+                "Requirements":[
+                        {
+                            "Type":"Water",
+                            "Bait":"Carrot Bait"
+                        }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":2500000
+            }},
+            {
+                "Name":"Agarimoo",
+                "LevelRequirement":15,
+                "Weight":950,
+                "Rarity":"Rare",
+                "XP":80,
+                "Requirements":[
+                        {
+                            "Type":"Water",
+                            "Misc":"Chumcap Bucket"
+                        }
+                ],
+                "Drops":{
+                    "Aquamarine Dye":2500000
+            }},
+            {
+            "Name":"Sea Leach",
+            "LevelRequirement":16,
+            "Weight":160,
+            "Rarity":"Rare",
+            "XP":675,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "Drops":{
+                "Aquamarine Dye":2500000
+            }},
+            {
+            "Name":"Guardian Defender",
+            "LevelRequirement":16,
+            "Weight":130,
+            "Rarity":"Epic",
+            "XP":1013,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "Drops":{
+                "Aquamarine Dye":2500000
+            }},
+            {
+            "Name":"Deep Sea Protector",
+            "LevelRequirement":18,
+            "Weight":88,
+            "Rarity":"Epic",
+            "XP":1350,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "Drops":{
+                "Aquamarine Dye":2500000
+            }},
+            {
+            "Name":"Water Hydra",
+            "LevelRequirement":19,
+            "Weight":18,
+            "Rarity":"Legendary",
+            "XP":2025,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                    {
+                        "Type":"Water"
+                    }
+            ],
+            "DropMultiplier":2,
+            "Drops":{
+                "Water Hydra Head":7.14,
+                "Aquamarine Dye":50000
+            }},
+        {
+            "Name":"Oasis Rabbit",
+            "LevelRequirement":10,
+            "Weight":300,
+            "Rarity":"Uncommon",
+            "XP":350,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Oasis"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Oasis Sheep",
+            "LevelRequirement":10,
+            "Weight":700,
+            "Rarity":"Uncommon",
+            "XP":350,
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Oasis"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Abyssal Miner",
+            "LevelRequirement":24,
+            "Weight":90,
+            "Rarity":"Legendary",
+            "XP":770,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Precursor Remnants"
+                },
+                {
+                    "Type":"Water",
+                    "Location":"Jungle"
+                },
+                {
+                    "Type":"Water",
+                    "Location":"Mithril Deposits"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Water Worm",
+            "LevelRequirement":15,
+            "Weight":300,
+            "Rarity":"Rare",
+            "XP":240,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Goblin Holdout"
+                }
+            ],
+            "Drops":{
+                "Worm Membrane":6.66,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Poisoned Water Worm",
+            "LevelRequirement":17,
+            "Weight":300,
+            "Rarity":"Rare",
+            "XP":270,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Goblin Holdout"
+                }
+            ],
+            "Drops":{
+                "Worm Membrane":5,
+                "Aquamarine Dye":2500000
+        }},
+         {
+            "Name":"Frog Man",
+            "LevelRequirement":5,
+            "Weight":1000,
+            "Rarity":"Common",
+            "XP":200,
+            "Boosts":{
+                "Hotspot Hazard":true,
+                "Hotspot Bait":true,
+                "Hotspot Hook":true,
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Snapping Turtle",
+            "LevelRequirement":10,
+            "Weight":250,
+            "Rarity":"Rare",
+            "XP":500,
+            "Boosts":{
+                "Hotspot Hazard":true,
+                "Hotspot Bait":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Broken Radar":50,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Blue Ringed Octopus",
+            "LevelRequirement":35,
+            "Weight":25,
+            "Rarity":"Legendary",
+            "XP":5000,
+            "Boosts":{
+                "Hotspot Hazard":true,
+                "Hotspot Bait":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Blue Ring":1,
+                "Octopus Tendril":100,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Wiki Tiki",
+            "LevelRequirement":40,
+            "Weight":5,
+            "Rarity":"Mythic",
+            "XP":20000,
+            "Boosts":{
+                "Hotspot Hazard":true,
+                "Hotspot Bait":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true,
+                "Enderman Slayer 9":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Bobbin Scriptures":40,
+                "Troubled Bubble":200,
+                "Tiki Mask":303.03,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Mithril Grubber",
+            "LevelRequirement":6,
+            "Weight":700,
+            "Rarity":"Uncommon",
+            "XP":0,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Abandoned Quarry"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Trash Gobbler",
+            "LevelRequirement":5,
+            "Weight":750,
+            "Rarity":"Common",
+            "XP":175,
+            "Boosts":{
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Dumpster Diver",
+            "LevelRequirement":5,
+            "Weight":500,
+            "Rarity":"Uncommon",
+            "XP":250,
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Bronze Bowl": 22.22,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Banshee",
+            "LevelRequirement":10,
+            "Weight":300,
+            "Rarity":"Rare",
+            "XP":1000,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Torn Cloth":22.22,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Bayou Sludge",
+            "LevelRequirement":15,
+            "Weight":200,
+            "Rarity":"Epic",
+            "XP":1000,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Poison Sample":100,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Alligator",
+            "LevelRequirement":20,
+            "Weight":50,
+            "Rarity":"Legendary",
+            "XP":1250,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Alligator Skin":1,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Titanoboa",
+            "LevelRequirement":30,
+            "Weight":10,
+            "Rarity":"Mythic",
+            "XP":10000,
+            "Boosts":{
+                "Whale Bait":true,
+                "Enderman Slayer 9":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Backwater Bayou"
+                }
+            ],
+            "Drops":{
+                "Titanoboa Shed":500,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Scarecrow",
+            "LevelRequirement":9,
+            "Weight":1000,
+            "Rarity":"Common",
+            "XP":420,
+            "Boosts":{
+                "Spooky Bait":true,
+                "Spooky Hook":true,
+                "Sonar":true,
+                "Phantom Hook":true,
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Spooky Festival"
+                }
+            ],
+            "Drops":{
+                "Green Candy":1,
+                "Purple Candy":4,
+                "Midnight Dye":1000000,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Nightmare",
+            "LevelRequirement":14,
+            "Weight":550,
+            "Rarity":"Rare",
+            "XP":820,
+            "Boosts":{
+                "Spooky Bait":true,
+                "Spooky Hook":true,
+                "Sonar":true,
+                "Phantom Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Spooky Festival"
+                }
+            ],
+            "Drops":{
+                "Green Candy":0.5,
+                "Purple Candy":1.11,
+                "Midnight Dye":1000000,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Werewolf",
+            "LevelRequirement":17,
+            "Weight":250,
+            "Rarity":"Epic",
+            "XP":1235,
+            "Boosts":{
+                "Spooky Bait":true,
+                "Spooky Hook":true,
+                "Sonar":true,
+                "Phantom Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Spooky Festival"
+                }
+            ],
+            "Drops":{
+                "Green Candy":0.5,
+                "Purple Candy":0.83,
+                "Deep Sea Orb":1000,
+                "Midnight Dye":1000000,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Phantom Fisher",
+            "LevelRequirement":21,
+            "Weight":90,
+            "Rarity":"Legendary",
+            "XP":2525,
+            "Boosts":{
+                "Spooky Bait":true,
+                "Spooky Hook":true,
+                "Sonar":true,
+                "Phantom Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Spooky Festival"
+                }
+            ],
+            "Drops":{
+                "Green Candy":0.2,
+                "Purple Candy":0.4,
+                "Deep Sea Orb":100,
+                "Midnight Dye":50000,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Grim Reaper",
+            "LevelRequirement":26,
+            "Weight":25,
+            "Rarity":"Legendary",
+            "XP":3950,
+            "Boosts":{
+                "Spooky Bait":true,
+                "Spooky Hook":true,
+                "Sonar":true,
+                "Phantom Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Spooky Festival"
+                }
+            ],
+            "Drops":{
+                "Green Candy":0.14,
+                "Purple Candy":0.25,
+                "Bobbin Scriptures":54.05,
+                "Deep Sea Orb":100,
+                "Midnight Dye":50000,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Frozen Steve",
+            "LevelRequirement":5,
+            "Weight":1100,
+            "Rarity":"Common",
+            "XP":101,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Hunk Of Ice":1,
+                "Ice Essence":2.5,
+                "White Gift":10,
+                "Iceberg Dye":2500000,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Frosty",
+            "LevelRequirement":6,
+            "Weight":800,
+            "Rarity":"Common",
+            "XP":203,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Hunk Of Ice":0.5,
+                "Ice Essence":0.5,
+                "Iceberg Dye":2500000,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Grinch",
+            "LevelRequirement":13,
+            "Weight":50,
+            "Rarity":"Uncommon",
+            "XP":405,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Ice Essence":0.25,
+                "Iceberg Dye":2500000,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Yeti",
+            "LevelRequirement":25,
+            "Weight":30,
+            "Rarity":"Legendary",
+            "XP":4050,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Hunk Of Blue Ice":0.285,
+                "Ice Essence":0.1,
+                "Red Gift":1,
+                "Enchanted Packed Ice":2,
+                "Epic Baby Yeti":33.33,
+                "Bobbin Scriptures":55.55,
+                "Hilt Of True Ice":66.66,
+                "Leg Baby Yeti":125,
+                "Iceberg Dye":50000,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Nutcracker",
+            "LevelRequirement":28,
+            "Weight":60,
+            "Rarity":"Rare",
+            "XP":950,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Red Gift":0.5,
+                "Iceberg Dye":500000,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Reindrake",
+            "LevelRequirement":28,
+            "Weight":60,
+            "Rarity":"Rare",
+            "XP":950,
+            "Boosts":{
+                "Ice Bait":true,
+                "Frozen Bait":true,
+                "Icy Hook":true,
+                "Icy Sinker":true,
+                "Whale Bait":true,
+                "Enderman Slayer 9":true,
+                "Drake Piper":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Location":"Jerrys Workshop"
+                }
+            ],
+            "Drops":{
+                "Prosperity Book":1
+        }},
+        {
+            "Name":"Nurse Shark",
+            "LevelRequirement":5,
+            "Weight":1100,
+            "Rarity":"Uncommon",
+            "XP":405,
+            "Boosts":{
+                "Shark Bait":true,
+                "Shark Sonar":true,
+                "Festival Fisher":true,
+                "Feeding Frenzy":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Fishing Festival"
+                }
+            ],
+            "Drops":{
+                "Shark Fin":0.5,
+                "Nurse Shark Tooth":10,
+                "Aquamarine Dye":5000000
+        }},
+        {
+            "Name":"Blue Shark",
+            "LevelRequirement":10,
+            "Weight":550,
+            "Rarity":"Rare",
+            "XP":810,
+            "Boosts":{
+                "Shark Bait":true,
+                "Shark Sonar":true,
+                "Festival Fisher":true,
+                "Feeding Frenzy":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Fishing Festival"
+                }
+            ],
+            "Drops":{
+                "Shark Fin":0.25,
+                "Blue Shark Tooth":10,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Tiger Shark",
+            "LevelRequirement":18,
+            "Weight":300,
+            "Rarity":"Epic",
+            "XP":1013,
+            "Boosts":{
+                "Shark Bait":true,
+                "Shark Sonar":true,
+                "Festival Fisher":true,
+                "Feeding Frenzy":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Fishing Festival"
+                }
+            ],
+            "Drops":{
+                "Shark Fin":0.125,
+                "Tiger Shark Tooth":10,
+                "Epic Megalodon":100,
+                "Aquamarine Dye":2500000
+        }},
+        {
+            "Name":"Great White Shark",
+            "LevelRequirement":24,
+            "Weight":150,
+            "Rarity":"Legendary",
+            "XP":2025,
+            "Boosts":{
+                "Shark Bait":true,
+                "Shark Sonar":true,
+                "Festival Fisher":true,
+                "Feeding Frenzy":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Water",
+                    "Event":"Fishing Festival"
+                }
+            ],
+            "Drops":{
+                "Shark Fin":0.0625,
+                "Great White Shark Tooth":10,
+                "Leg Megalodon":100,
+                "Aquamarine Dye":50000
+        }},
+        {
+            "Name":"Magma Slug",
+            "LevelRequirement":27,
+            "Weight":1600,
+            "Rarity":"Uncommon",
+            "XP":730,
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.2,
+                "Carmine Dye":5000000
+        }},
+        {
+            "Name":"Moogma",
+            "LevelRequirement":28,
+            "Weight":1200,
+            "Rarity":"Rare",
+            "XP":950,
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.125,
+                "Carmine Dye":5000000
+        }},
+        {
+            "Name":"Lava Leech",
+            "LevelRequirement":30,
+            "Weight":600,
+            "Rarity":"Rare",
+            "XP":1400,
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.05,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Pyroclastic Worm",
+            "LevelRequirement":31,
+            "Weight":400,
+            "Rarity":"Rare",
+            "XP":1100,
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.1,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Lava Flame",
+            "LevelRequirement":33,
+            "Weight":360,
+            "Rarity":"Rare",
+            "XP":2100,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.025,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Fire Eel",
+            "LevelRequirement":34,
+            "Weight":280,
+            "Rarity":"Rare",
+            "XP":2200,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.02,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Taurus",
+            "LevelRequirement":35,
+            "Weight":160,
+            "Rarity":"Epic",
+            "XP":4300,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle"
+                }
+            ],
+            "Drops":{
+                "Silver Magma Fish":1,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Thunder",
+            "LevelRequirement":36,
+            "Weight":40,
+            "Rarity":"Mythic",
+            "XP":12000,
+            "Boosts":{
+                "Whale Bait":true,
+                "Enderman Slayer 9":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Bronze Trophy Hunter"
+                },
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Silver Trophy Hunter"
+                }
+            ],
+            "Drops":{
+                "Silver Magma Fish":0.1,
+                "Flash Book":66.66,
+                "Carmine Dye":50000
+        }},
+        {
+            "Name":"Lord Jawbus",
+            "LevelRequirement":45,
+            "Weight":8,
+            "Rarity":"Mythic",
+            "XP":40000,
+            "Boosts":{
+                "Whale Bait":true,
+                "Enderman Slayer 9":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Silver Trophy Hunter"
+                }
+            ],
+            "Drops":{
+                "Silver Magma Fish":0.04,
+                "Magma Lord Frag":1,
+                "Radioactive Vile":200,
+                "Carmine Dye":50000
+        }},
+        {
+            "Name":"Fried Chicken",
+            "LevelRequirement":14,
+            "Weight":1000,
+            "Rarity":"Common",
+            "XP":400,
+            "Boosts":{
+                "Hotspot Bait":true,
+                "Hotspot Hazard":true,
+                "Hotspot Hook":true,
+                "Common Hook":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":1,
+                "Fried Feather":2,
+                "Carmine Dye":5000000
+        }},
+        {
+            "Name":"Fireproof Witch",
+            "LevelRequirement":16,
+            "Weight":250,
+            "Rarity":"Rare",
+            "XP":1250,
+            "Boosts":{
+                "Hotspot Bait":true,
+                "Hotspot Hazard":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Magma Fish":0.01666,
+                "Singed Powder":40,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Fiery Scuttler",
+            "LevelRequirement":37,
+            "Weight":25,
+            "Rarity":"Legendary",
+            "XP":15000,
+            "Boosts":{
+                "Hotspot Bait":true,
+                "Hotspot Hazard":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Silver Magma Fish":0.083,
+                "Scorched Crab Stick":1,
+                "Severed Pincer":500,
+                "Scuttler Shell":1000,
+                "Carmine Dye":50000
+        }},
+        {
+            "Name":"Ragnarok",
+            "LevelRequirement":47,
+            "Weight":5,
+            "Rarity":"Mythic",
+            "XP":20000,
+            "Boosts":{
+                "Hotspot Bait":true,
+                "Hotspot Hazard":true,
+                "Hotspot Hook":true,
+                "Whale Bait":true,
+                "Enderman Slayer 9":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Crimson Isle",
+                    "Misc":"Hotspot"
+                }
+            ],
+            "Drops":{
+                "Silver Magma Fish":0.03125,
+                "Bobbin Scriptures":22.22,
+                "Chain Of The End Times":40,
+                "Brimstone Handle":50,
+                "Burnt Texts":100,
+                "Carmine Dye":50000
+        }},
+        {
+            "Name":"Flaming Worm",
+            "LevelRequirement":19,
+            "Weight":180,
+            "Rarity":"Rare",
+            "XP":240,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Precursor Remnants"
+                }
+            ],
+            "Drops":{
+                "Worm Membrane":4,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Lava Blaze",
+            "LevelRequirement":20,
+            "Weight":36,
+            "Rarity":"Epic",
+            "XP":548,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Magma Fields"
+                }
+            ],
+            "Drops":{
+                "Blazen Sphere":100,
+                "Magma Core":200,
+                "Carmine Dye":2500000
+        }},
+        {
+            "Name":"Lava Pigman",
+            "LevelRequirement":22,
+            "Weight":36,
+            "Rarity":"Epic",
+            "XP":568,
+            "Boosts":{
+                "Whale Bait":true
+            },
+            "Requirements":[
+                {
+                    "Type":"Lava",
+                    "Location":"Magma Fields"
+                }
+            ],
+            "Drops":{
+                "Magma Core":200,
+                "Carmine Dye":2500000
+        }}
+    ]

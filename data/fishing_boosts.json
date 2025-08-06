@@ -1,0 +1,85 @@
+{
+    "Sonar":{
+        "Amount":1.25,
+        "Tiers":100,
+        "Type":"Pet",
+        "ItemName":"Bat"
+    },
+    "Spooky Bait":{
+        "Amount":1.15,
+        "Type":"Bait",
+        "ItemName":"Spooky Bait"
+    },
+    "Ice Bait":{
+        "Amount":1.15,
+        "Type":"Bait",
+        "ItemName":"Ice Bait"
+    },
+    "Frozen Bait":{
+        "Amount":1.35,
+        "Type":"Bait",
+        "ItemName":"Frozen Bait"
+    },
+    "Icy Sinker":{
+        "Amount":3,
+        "Type":"Sinker",
+        "ItemName":"Icy Sinker"
+    },
+    "Shark Bait":{
+        "Amount":1.2,
+        "Type":"Bait",
+        "ItemName":"Shark Bait"
+    },
+    "Whale Bait":{
+        "Amount":1.25,
+        "Type":"Bait",
+        "ItemName":"Whale Bait"
+    },
+    "Squid Hat":{
+        "Amount":2,
+        "Type":"Hat",
+        "ItemName":"Whale Bait"
+    },
+    "Drake Piper":{
+        "Amount":1.1,
+        "Type":"Perk",
+        "ItemName":"Drake Piper"
+    },
+    "Enderman Slayer 9":{
+        "Amount":1.15,
+        "Type":"Perk",
+        "ItemName":"Enderman Slayer 9"
+    },
+    "Spooky Hook":{
+        "Amount":1.1,
+        "Tiers":5,
+        "Type":"Perk",
+        "ItemName":"Spooky Hook"
+    },
+    "Icy Hook":{
+        "Amount":1.1,
+        "Tiers":5,
+        "Type":"Perk",
+        "ItemName":"Icy Hook"
+    },
+    "Shark Sonar":{
+        "Amount":1.1,
+        "Tiers":5,
+        "Type":"Perk",
+        "ItemName":"Shark Sonar"
+    },
+    "Feeding Frenzy":{
+        "Amount":1.2,
+        "Tiers":100,
+        "CustomStart":1.1,
+        "Type":"Pet",
+        "ItemName":"Megalodon"
+    },
+    "Festival Fisher":{
+        "Amount":1.25,
+        "Tiers":4,
+        "CustomTiers":[0,0,15,20,25],
+        "Type":"Armor",
+        "ItemName":"Shark Scale"
+    }
+}
